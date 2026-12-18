@@ -48,13 +48,13 @@
         </div>
         <ul>
           <li>
-            <a href="" class="gayab">Home</a>
-            <a href="" class="gayab">About</a>
-            <a href="" class="gayab">Skills</a>
-            <a href="" class="gayab">Education</a>
-            <a href="" class="gayab">Contact</a>
+            <a href="#" class="gayab" >Home</a>
+            <a href="#about" class="gayab">About</a>
+            <a href="#skill" class="gayab">Skills</a>
+            <a href="#education" class="gayab">Education</a>
+            <a href="#contact" class="gayab">Contact</a>
             <button class="btn">
-              <a href="./resume/Resume.pdf">Download CV</a>
+              <a href="./resume/Resume (1).pdf">Download CV</a>
             </button>
           </li>
         </ul>
@@ -65,7 +65,7 @@
       <!-- im passionate developer interested in creating attractive and user friendly websites -->
       <!-- view my projects-button -->
 
-      <section class="hero-sec">
+      <section class="hero-sec" href="#">
         <div class="hero-main-div">
           <div class="content">
             <h2>Hello, I"m</h2>
@@ -76,8 +76,14 @@
               attractive and user friendly websites
             </p>
             <div class="btn-cont">
-              <button class="btn">View Projects</button>
-              <button class="btn-2">Contact Me</button>
+              <button class="btn" >
+                <a href="#project">View Project</a>
+              </button>
+
+
+              <button class="btn-2" >
+            <a href="#contact" >Contact Me</a>
+              </button>
             </div>
 
             <div>
@@ -132,7 +138,17 @@
     </div>
     <section class="about">
       <div class="about-heading-container">
-        <svg
+
+
+     
+
+
+          <!-- ABOUT SECTION -->
+<section class="about-section" id="about">
+<div class="about-sec-container">
+
+<div style="display: flex; align-items: center;">
+  <h1>About Me</h1>        <svg
           xmlns="http://www.w3.org/2000/svg"
           width="44"
           height="44"
@@ -144,15 +160,7 @@
             d="m16.71 16.71 4.7-4.71-4.7-4.71-1.42 1.42 3.3 3.29-3.3 3.29zm-8-1.42L5.41 12l3.3-3.29-1.42-1.42L2.59 12l4.7 4.71zM14 3l-.98-.22-2 9-2 9L10 21l.98.22 2-9 2-9z"
           ></path>
         </svg>
-
-     
-
-
-          <!-- ABOUT SECTION -->
-<section class="about-section" >
-<div class="about-sec-container">
-
-<h1>About Me</h1>
+</div>
 
     <h2>Turning Ideas Into Digital Experiences.</h2>
 
@@ -180,35 +188,28 @@
         I also enjoy exploring modern UI/UX trends, creative animations,
         and new technologies to make web experiences more engaging.
     </p>
-
     <h2>My Goal</h2>
 
     <p>
         To continuously improve my development skills, solve real-world
         problems, and build scalable applications that make a difference.
     </p>
-
 </div>
 
 <div>
 
 <div class="circle-container modify">
-    <img src="./img//Professional Suit Portrait Cutout.png" width="400px" alt="">
+    <img src="./img//Professional Suit Portrait Cutout.png" width="300px" height="400px" alt="">
 </div>
-
 </div>
-    
-
 </section>
-
-
 
         </div>
       </div>
     </section>
 
 
-    <section class="tech-skills">
+    <section class="tech-skills" id="skill">
  <h1 class="techh1">Technical Skills</h1>
 
         <div class="tech-container">
@@ -298,8 +299,9 @@
             </div>
           </div>
     </section>
-  
-    <section class="project">
+
+  <!-- PROJECT -->
+    <section class="project" id="project">
         <h1 class="p-heading">PROJECTS</h1>
      <div>
             <h2 style="color: white; display: flex; align-items: center; justify-content: center; padding: 20px; letter-spacing: 1px; font-family: sans-serif;">MERN Stack Proejcts</h2>
@@ -348,7 +350,7 @@ justify-content: space-around; font-family: sans-serif;margin-top: 20px; padding
         <h2 style="color: white;">Admindashboard Project</h2>
 </div>
 
-<div style="display: flex;align-items: center; justify-content: space-around;">
+<div style="display: flex;align-items: center; justify-content: space-around; gap: 30px;">
 
     <a href="https://movie-ticket-booking-snowy.vercel.app/">
        <div class="project-box">
@@ -383,7 +385,7 @@ justify-content: space-around; font-family: sans-serif;margin-top: 20px; padding
         </div>
     </section>
 
-<section class="contact">
+<section class="contact" id="contact">
   <h1 style="display:flex; align-items: center; justify-content: center;font-family: sans-serif; margin-top: 20px;">Contact US</h1>
 <div >
 
@@ -393,12 +395,14 @@ justify-content: space-around; font-family: sans-serif;margin-top: 20px; padding
   <div>
 
     <div class="img-flex">
-       <img src="./img/Colorful Hands Holding CONTACT Letters.png" alt="" width="600px"  >
+       <img src="./img/Colorful Hands Holding CONTACT Letters.png" alt="" width="700px"  >
      
     </div>
 
   </div>
-  <div>
+
+
+  <div class="contact-sec">
 
        <h1>Contact Me</h1>
 
@@ -413,6 +417,7 @@ justify-content: space-around; font-family: sans-serif;margin-top: 20px; padding
       <input type="text" placeholder="enter your Number" class="input-design">
    <p class="mar">Address:</p>
       <input type="text" placeholder="enter your Address" class="input-design">
+          <button class="btn" style="margin-top: 10px;">Send Message</button>
      </form>
     </div>
 </div>
@@ -420,6 +425,12 @@ justify-content: space-around; font-family: sans-serif;margin-top: 20px; padding
 
 
 </section>
+
+
+
+<footer class="footer-design">
+  <p>copyright &copy</p>
+</footer>
 
 
     <!-- Load Three.js first -->
